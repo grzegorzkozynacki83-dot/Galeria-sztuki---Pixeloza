@@ -1,0 +1,33 @@
+
+body{
+	font-family:'Press Start 2P', cursive;
+	background: #111;
+	color:#0f0;
+	text-align: center;
+	padding: 20px;
+}
+h1{
+	font-size: 20px;
+	margin-bottom: 30px;
+}
+
+
+.pixel-image{
+	width: 256px;
+	height: auto;
+	image-rendering: pixelated;
+	image-rendering: crisp-edges;
+	display:block;
+	margin: 0 auto;
+	border: 3px solid #0f0;
+}
+
+figure{
+	margin: 20px auto;
+}
+
+figcaption{
+	margin-top: 10px;
+	font-size: 12px;
+	color: #0f0;
+}
